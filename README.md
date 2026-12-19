@@ -227,7 +227,7 @@ RLS позволяет задавать правила доступа к опе�
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone <URL-репозитория>
+   git clone git@github.com:PhantomApple/GhostWithApple.git
    ```
 2. Откройте `testios1.xcodeproj` в Xcode.
 3. Дождитесь загрузки зависимостей Swift Package Manager.
