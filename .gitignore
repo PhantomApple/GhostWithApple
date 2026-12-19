@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.localized
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+secrets/
+
+# Local editor settings
+.vscode/
+
+# Local Supabase configuration
+Local.xcconfig
+Secrets.xcconfig
+*.xcconfig.local
